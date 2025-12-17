@@ -1,5 +1,5 @@
 /index.html
-  Document-Isolation-Policy: isolate-and-credentialless
+  Test: test
 
 /
   Document-Isolation-Policy: isolate-and-credentialless
